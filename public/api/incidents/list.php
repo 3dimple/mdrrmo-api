@@ -106,8 +106,10 @@ try {
             latitude,
             longitude,
             gps_accuracy,
+            photo_path,
             status,
-            reported_at
+            reported_at,
+            updated_at
         FROM public.emergency_incidents
         WHERE 1 = 1
     ';
